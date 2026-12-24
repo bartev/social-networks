@@ -16,8 +16,9 @@ n = st.slider(label="Number of nodes", min_value=5, max_value=30, value=10)
 p = st.slider(
     label="Probability of edge creation", min_value=0.1, max_value=1.0, value=0.3
 )
+foobar = "foobar"
 view_option = st.sidebar.multiselect(
-    label="Choose display format(s):", options=[choice_mpl, choice_pyv]
+    label="Choose display format(s):", options=[choice_mpl, choice_pyv, "noob"]
 )
 
 # Create a simple graph
